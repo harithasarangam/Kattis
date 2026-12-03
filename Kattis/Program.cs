@@ -52,7 +52,7 @@
             */
 
 
-            
+
             /*int n = int.Parse(Console.ReadLine());
 
             if (n >= 13)
@@ -66,6 +66,18 @@
 
 
 
+            /*
+
+            long a = long.Parse(Console.ReadLine());
+
+            double perimeter = 4 * Math.Sqrt(a);
+
+            Console.WriteLine(perimeter.ToString("R"));
+            */
+
+
+
+        
         }
     }
 }
